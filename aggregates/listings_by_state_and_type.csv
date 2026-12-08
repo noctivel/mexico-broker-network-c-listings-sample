@@ -1,0 +1,106 @@
+state_code,state,property_type,listings
+01,Aguascalientes,Casa en condominio,5
+03,Baja California Sur,Departamento,48
+03,Baja California Sur,Terreno,7
+03,Baja California Sur,Casa,4
+03,Baja California Sur,Casa en condominio,1
+03,Baja California Sur,Local comercial,1
+09,Ciudad de México,Departamento,12003
+09,Ciudad de México,Casa,1972
+09,Ciudad de México,Oficina,1654
+09,Ciudad de México,Casa en condominio,1510
+09,Ciudad de México,Terreno,822
+09,Ciudad de México,Local comercial,487
+09,Ciudad de México,Bodega / Nave industrial,278
+09,Ciudad de México,Edificio,25
+09,Ciudad de México,Otro,12
+09,Ciudad de México,Not stated,3
+09,Ciudad de México,Hotel,1
+11,Guanajuato,Departamento,51
+11,Guanajuato,Casa,40
+11,Guanajuato,Terreno,23
+11,Guanajuato,Casa en condominio,21
+11,Guanajuato,Local comercial,2
+11,Guanajuato,Bodega / Nave industrial,1
+12,Guerrero,Departamento,124
+12,Guerrero,Casa,22
+12,Guerrero,Casa en condominio,21
+12,Guerrero,Terreno,18
+12,Guerrero,Local comercial,2
+13,Hidalgo,Casa,6
+13,Hidalgo,Terreno,6
+13,Hidalgo,Bodega / Nave industrial,2
+13,Hidalgo,Casa en condominio,2
+13,Hidalgo,Departamento,1
+15,Estado de México,Departamento,3199
+15,Estado de México,Casa,1132
+15,Estado de México,Terreno,607
+15,Estado de México,Casa en condominio,417
+15,Estado de México,Bodega / Nave industrial,245
+15,Estado de México,Oficina,121
+15,Estado de México,Local comercial,111
+15,Estado de México,Not stated,79
+15,Estado de México,Otro,72
+15,Estado de México,Hotel,2
+15,Estado de México,Edificio,1
+17,Morelos,Casa,400
+17,Morelos,Terreno,130
+17,Morelos,Casa en condominio,121
+17,Morelos,Departamento,43
+17,Morelos,Local comercial,14
+17,Morelos,Oficina,1
+19,Nuevo León,Departamento,1514
+19,Nuevo León,Casa,1271
+19,Nuevo León,Terreno,1041
+19,Nuevo León,Bodega / Nave industrial,579
+19,Nuevo León,Oficina,362
+19,Nuevo León,Local comercial,260
+19,Nuevo León,Casa en condominio,22
+19,Nuevo León,Otro,22
+19,Nuevo León,Not stated,6
+21,Puebla,Casa,122
+21,Puebla,Departamento,57
+21,Puebla,Terreno,46
+21,Puebla,Casa en condominio,10
+21,Puebla,Bodega / Nave industrial,7
+21,Puebla,Oficina,6
+21,Puebla,Local comercial,4
+21,Puebla,Edificio,1
+21,Puebla,Hotel,1
+22,Querétaro,Casa en condominio,341
+22,Querétaro,Casa,320
+22,Querétaro,Departamento,271
+22,Querétaro,Terreno,165
+22,Querétaro,Bodega / Nave industrial,41
+22,Querétaro,Local comercial,29
+22,Querétaro,Oficina,11
+23,Quintana Roo,Departamento,2675
+23,Quintana Roo,Casa,497
+23,Quintana Roo,Terreno,460
+23,Quintana Roo,Casa en condominio,137
+23,Quintana Roo,Local comercial,74
+23,Quintana Roo,Desarrollo,39
+23,Quintana Roo,Oficina,29
+23,Quintana Roo,Bodega / Nave industrial,17
+23,Quintana Roo,Hotel,5
+25,Sinaloa,Departamento,1
+30,Veracruz,Casa,2
+30,Veracruz,Terreno,2
+30,Veracruz,Departamento,1
+31,Yucatán,Casa,1276
+31,Yucatán,Departamento,1268
+31,Yucatán,Casa en condominio,902
+31,Yucatán,Terreno,387
+31,Yucatán,Local comercial,38
+31,Yucatán,Bodega / Nave industrial,35
+31,Yucatán,Oficina,29
+31,Yucatán,Hotel,3
+,Not stated,Casa,3577
+,Not stated,Departamento,282
+,Not stated,Terreno,67
+,Not stated,Desarrollo,56
+,Not stated,Casa en condominio,30
+,Not stated,Local comercial,10
+,Not stated,Oficina,8
+,Not stated,Bodega / Nave industrial,7
+,Not stated,Hotel,1

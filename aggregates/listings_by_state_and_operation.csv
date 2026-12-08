@@ -1,0 +1,29 @@
+state_code,state,operation_type,listings
+01,Aguascalientes,Venta,5
+03,Baja California Sur,Venta,61
+09,Ciudad de México,Venta,16793
+09,Ciudad de México,Renta,1974
+11,Guanajuato,Venta,137
+11,Guanajuato,Renta,1
+12,Guerrero,Venta,186
+12,Guerrero,Renta,1
+13,Hidalgo,Venta,15
+13,Hidalgo,Renta,2
+15,Estado de México,Venta,5606
+15,Estado de México,Renta,380
+17,Morelos,Venta,699
+17,Morelos,Renta,10
+19,Nuevo León,Venta,4308
+19,Nuevo León,Renta,769
+21,Puebla,Venta,244
+21,Puebla,Renta,10
+22,Querétaro,Venta,1157
+22,Querétaro,Renta,21
+23,Quintana Roo,Venta,3844
+23,Quintana Roo,Renta,89
+25,Sinaloa,Venta,1
+30,Veracruz,Venta,5
+31,Yucatán,Venta,3904
+31,Yucatán,Renta,34
+,Not stated,Venta,3871
+,Not stated,Renta,167
